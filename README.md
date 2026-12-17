@@ -29,9 +29,9 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 ## 🤖 FTC Almaty Tech Cup 2025 — Team #28865
 
 **Top 10 — FIRST Tech Challenge (FTC)**  
-**Location:** Almaty, Kazakhstan · **Year:** 2025
+**Almaty, Kazakhstan · 2025**
 
-Our four-member team developed, built, tested, and operated an FTC robot for the Almaty Tech Cup 2025. The project involved CAD and mechanical design, engineering and assembly, programming, testing, troubleshooting, driver operation, and match strategy.
+Our four-member team developed, built, tested, and operated an FTC robot for the Almaty Tech Cup 2025. The project covered concept development, CAD and mechanical design, prototyping, assembly, programming, testing, troubleshooting, driver operation, and match strategy.
 
 ### 🎧 My Role — Designer & Coach
 
@@ -52,20 +52,90 @@ As the team's Coach during matches, I supported:
 | **Nazarov Asadbek** | Mechanical Engineer | Driver — movement and positioning |
 | **Narziyev Akbarshox** | Software Coder | Human Player |
 
-### 🤖 Robot Development
+### 📐 CAD & Mechanical Design
 
-The team documented the development process from concept and CAD design through prototyping, assembly, testing, troubleshooting, and competition preparation. The project brought together mechanical design, robot mechanisms, engineering, programming, electronics, and driver control.
+CAD was used to develop the robot structure, mechanical components, manipulator mechanisms, and component positioning. The design work went through revisions to improve the mechanisms and prepare parts for manufacturing and assembly.
 
-### 📚 Project Skills & Lessons
+<p align="center">
+  <img width="48%" src="https://github.com/user-attachments/assets/9bc10991-b0d5-4682-843f-3d6953dd18ba" alt="Robot CAD design" />
+  <img width="48%" src="https://github.com/user-attachments/assets/93bd7c08-7c15-4c3a-92ea-69e9e7689da3" alt="CAD mechanical components" />
+</p>
+<p align="center">
+  <img width="48%" src="https://github.com/user-attachments/assets/e850a889-3223-42e0-9c2e-874bca286fa7" alt="CAD mechanism detail" />
+  <img width="48%" src="https://github.com/user-attachments/assets/813e09bd-bab8-4337-8528-f9fc7f966244" alt="CAD assembly detail" />
+</p>
 
-The project provided practical team experience in:
-- Competitive robotics and FIRST Tech Challenge
+### 🔧 Robot Development Process
+
+The robot went through several development stages:
+
+1. **Concept:** Discussed the game requirements and developed initial robot and mechanism ideas.
+2. **CAD design:** Created the robot structure and mechanism designs.
+3. **Prototyping:** Built early mechanism versions and tested design options.
+4. **Assembly:** Integrated the mechanical and electronic components.
+5. **Testing:** Evaluated movement, manipulator mechanisms, reliability, and driver control.
+6. **Troubleshooting:** Identified issues and refined the robot through repeated testing.
+7. **Competition preparation:** Practiced match scenarios and coordinated the drive team.
+
+<p align="center">
+  <img width="48%" src="https://github.com/user-attachments/assets/c9bf8e58-3523-4c5d-84f2-5504aeae76f3" alt="Robot concept development" />
+  <img width="48%" src="https://github.com/user-attachments/assets/3bebeedc-dd4a-4750-97fc-1d3aec711051" alt="Robot CAD development" />
+</p>
+<p align="center">
+  <img width="48%" src="https://github.com/user-attachments/assets/b3393590-f768-4c87-8bfe-2b3d4d1a555c" alt="Robot prototype" />
+  <img width="48%" src="https://github.com/user-attachments/assets/30de6943-6506-4da6-a6a4-ff2e039f28fa" alt="Robot assembly" />
+</p>
+
+### 🤖 Robot & Competition Photos
+
+The robot was developed specifically for the FTC challenge. Its development brought together mechanical design, robot mechanisms, engineering and assembly, programming, electronics, and driver control.
+
+<p align="center">
+  <img width="48%" src="https://github.com/user-attachments/assets/055e5a29-4eb2-487a-bf95-659d0d4ac7e8" alt="Completed competition robot" />
+  <img width="48%" src="https://github.com/user-attachments/assets/edfaa9d9-0da8-4d94-ad59-abfe73b0fe55" alt="Team robot at work" />
+</p>
+<p align="center">
+  <img width="48%" src="https://github.com/user-attachments/assets/6c5e8cc3-3bb7-47c9-a20e-852d34820167" alt="Robot driving practice" />
+  <img width="48%" src="https://github.com/user-attachments/assets/1307cd4b-9f03-4ecb-b16d-c766722a6707" alt="FTC competition field" />
+</p>
+
+### 🎮 Competition Roles
+
+The team used a four-person competition structure:
+- **Driver 1 — Shoxruxmirzo:** controlled the manipulator mechanisms.
+- **Driver 2 — Asadbek:** controlled robot movement, driving, and positioning.
+- **Human Player — Akbarshox:** performed the Human Player role and coordinated with the drive team.
+- **Coach — Mirsaid:** supported communication, match planning, strategy, decision-making, and team coordination.
+
+### 🎥 Robot Training Videos
+
+- [TeleOp training](https://www.youtube.com/shorts/fwqq_3xS0Bo)
+- [Autonomous Basket training](https://www.youtube.com/shorts/oh3LvtvCnps)
+- [Autonomous Chamber training](https://www.youtube.com/shorts/elgwedObaC8)
+
+### 🏆 Competition Result
+
+**Top 10 — FIRST Tech Challenge, Almaty Tech Cup 2025**  
+The competition provided practical experience in competitive robotics, engineering, teamwork, problem-solving, and making decisions under match pressure.
+
+### 🧠 Skills & Lessons
+
+**Technical experience**
 - CAD design and mechanical engineering
-- Robot programming, electronics, and mechanism development
-- Testing, troubleshooting, and iterative improvement
-- Competition strategy, communication, and quick decision-making under pressure
+- Robot mechanisms and prototyping
+- Programming and electronics
+- Assembly, testing, and troubleshooting
+- Driver control and competition preparation
 
-**Project documentation:** [FTC Almaty Tech Cup 2025 — Full Repository](https://github.com/khafizoffshokhrukh-debug/FTC-Almaty-Tech-Cup-2025)
+**Competition experience**
+- Match strategy and planning
+- Team communication and coordination
+- Quick decision-making under pressure
+- Collaboration across design, engineering, and programming
+
+The project reinforced that competitive robotics depends on the complete development cycle:
+
+**Concept → CAD → Engineering → Programming → Testing → Communication → Strategy**
 
 ---
 
