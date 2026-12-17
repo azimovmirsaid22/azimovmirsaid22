@@ -21,18 +21,6 @@ Welcome to my GitHub profile! I am a robotics systems designer and competition c
 **Additional recognition:** Dubai FIRST Off-Season 2025 — Finalist Alliance Captain Award (Team The Reckless).
 ---
 
-## 👥 Our Championship Team Structure (Almaty Tech Cup)
-During the international **Almaty Tech Cup 2025**, our 4-member squad executed a highly coordinated operational structure:
-
-| Team Member | Technical Role | Competition / Drive Team Role |
-| :--- | :--- | :--- |
-| **Azimov Mirsaid** | Visual design, robot construction & programming contributions | **Coach** (match strategy & coordination) |
-| **Shoxruxmirzo Xafizov** | 📐 CAD Designer | 🎮 **Driver 1** (Manipulator Mechanisms Control) |
-| **Nazarov Asadbek** | 🔧 Mechanical Engineer | 🎮 **Driver 2** (Robot Movement & Positioning) |
-| **Narziyev Akbarshox** | 💻 Software Coder | 🕹 **Human Player** (Field Element Management) |
-
----
-
 ## 🤖 FTC Almaty Tech Cup 2025 — Team #28865
 
 **FTC Semifinalist — Almaty TechCup 2025**  
@@ -51,12 +39,12 @@ As the team's Coach during matches, I also supported:
 - Coordination between the drivers and Human Player
 ### 👥 Team Structure
 
-| Team Member | Technical Role | Competition Role |
+| Team Member | Project Contribution | Competition Role |
 | :--- | :--- | :--- |
-| **Azimov Mirsaid** | Visual design · Construction · Programming | **Coach** |
-| **Shoxruxmirzo Xafizov** | CAD Designer | Driver — manipulator mechanisms |
-| **Nazarov Asadbek** | Mechanical Engineer | Driver — movement and positioning |
-| **Narziyev Akbarshox** | Software Coder | Human Player |
+| **Azimov Mirsaid** | Visual design, robot construction, programming contributions | **Coach** |
+| **Shoxruxmirzo Xafizov** | CAD design | **Driver 1** — manipulator mechanisms |
+| **Nazarov Asadbek** | Mechanical engineering | **Driver 2** — movement and positioning |
+| **Narziyev Akbarshox** | Software coding | **Human Player** |
 
 ### 📐 CAD & Mechanical Design
 
@@ -73,15 +61,17 @@ CAD was used to develop the robot structure, mechanical components, manipulator 
 
 ### 🔧 Robot Development Process
 
-The robot went through several development stages:
+The robot progressed through seven development stages:
 
-1. **Concept:** Discussed the game requirements and developed initial robot and mechanism ideas.
-2. **CAD design:** Created the robot structure and mechanism designs.
-3. **Prototyping:** Built early mechanism versions and tested design options.
-4. **Assembly:** Integrated the mechanical and electronic components.
-5. **Testing:** Evaluated movement, manipulator mechanisms, reliability, and driver control.
-6. **Troubleshooting:** Identified issues and refined the robot through repeated testing.
-7. **Competition preparation:** Practiced match scenarios and coordinated the drive team.
+1. **Concept development** — reviewed the game requirements and explored initial robot and mechanism ideas.
+2. **CAD design** — planned the robot structure, component layout, and mechanisms.
+3. **Prototyping** — built and evaluated early mechanism versions.
+4. **Assembly** — integrated the mechanical and electronic components.
+5. **Testing** — evaluated movement, mechanisms, reliability, and driver control.
+6. **Troubleshooting** — identified issues and refined the robot through repeated tests.
+7. **Competition preparation** — practiced match scenarios and coordinated the drive team.
+
+The gallery follows the project sequence, from the first concept to the assembled robot.
 
 | **01 · Concept** | **02 · CAD Design** |
 | :---: | :---: |
