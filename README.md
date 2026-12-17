@@ -5,6 +5,30 @@ Welcome to my GitHub profile! I am a robotics systems designer and competition c
 
 ---
 
+---
+
+## 📚 ENGINEERING PORTFOLIOS
+
+<blockquote>
+  <h3>Explore My Robotics & Engineering Work</h3>
+  <p>Project documentation, robot development, technical design, and competition work.</p>
+  <p>
+    <a href="./engineering%20portfolio%20AlCringe_.pdf">
+      <img src="https://img.shields.io/badge/OPEN-AL--CRINGE%20PORTFOLIO-1565C0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open AL-CRINGE Engineering Portfolio PDF" />
+    </a>
+  </p>
+  <p><strong>AL-CRINGE Engineering Portfolio · 2025</strong><br/>FTC team project and engineering documentation.</p>
+  <hr/>
+  <p>
+    <a href="https://github.com/user-attachments/files/33451795/engineering.portfolio.pdf">
+      <img src="https://img.shields.io/badge/OPEN-ENGINEERING%20PORTFOLIO-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open Engineering Portfolio PDF" />
+    </a>
+  </p>
+  <p><strong>Engineering Portfolio</strong><br/>Additional robotics and engineering work.</p>
+</blockquote>
+
+---
+
 ## 🏆 Competition Achievements
 
 | Year | Competition | Result |
@@ -143,15 +167,6 @@ Certificate scans are not yet included in this repository. The achievements abov
   <img width="4240" height="2384" alt="DSC00650" src="https://github.com/user-attachments/assets/10e1dcd4-c84c-4ee5-b6c2-7731bea75d8f" />
 
 </p>
-
-### 📁 Engineering Portfolios
-
-**01. AL-CRINGE Engineering Portfolio (2025)**  
-[View PDF](./engineering%20portfolio%20AlCringe_.pdf)
-
-**02. Engineering Portfolio**  
-[View existing portfolio](https://github.com/user-attachments/files/33451795/engineering.portfolio.pdf)
-
 
 ## 🛠 Professional Robotics Experience
 
