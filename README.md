@@ -17,14 +17,14 @@ Welcome to my GitHub profile! I am a robotics systems designer and competition c
       <img src="https://img.shields.io/badge/OPEN-AL--CRINGE%20PORTFOLIO-1565C0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open AL-CRINGE Engineering Portfolio PDF" />
     </a>
   </p>
-  <p><strong>AL-CRINGE Engineering Portfolio · 2025</strong><br/>FTC team project and engineering documentation.</p>
+  <p><strong>AL-CRINGE Engineering Portfolio · 2025</strong><br/>FTC team project, robot development, and engineering documentation.</p>
   <hr/>
   <p>
     <a href="https://github.com/user-attachments/files/33451795/engineering.portfolio.pdf">
-      <img src="https://img.shields.io/badge/OPEN-ENGINEERING%20PORTFOLIO-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open Engineering Portfolio PDF" />
+      <img src="https://img.shields.io/badge/OPEN-THE%20RECKLESS%20PORTFOLIO-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open The Reckless Engineering Portfolio PDF" />
     </a>
   </p>
-  <p><strong>Engineering Portfolio</strong><br/>Additional robotics and engineering work.</p>
+  <p><strong>The Reckless Engineering Portfolio</strong><br/>FTC team portfolio and competition engineering work.</p>
 </blockquote>
 
 ---
