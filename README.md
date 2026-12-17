@@ -5,13 +5,20 @@ Welcome to my GitHub profile! I am a robotics systems designer and competition c
 
 ---
 
-## 🏆 Top Competition Milestones (2025 - 2026)
-* 🥈 **Finalist Alliance Captain Award** | Dubai FIRST Off-Season 2025 — *FIRST Tech Challenge* (Team The Reckless)
-* 🏅 **Top 10 Team & International Excellence Award** | Almaty Tech Cup 2025 — *FIRST Tech Challenge* (Team #28865 / AL-cringe)
-* 🥇 **1st Place** | Robot.Uz 2024
-* 🥇 **1st Place (Line Follower)** | Kelajak Muhandislari 2026
-* 🥇 **First Global Challenge 2022** | 1st Place (Uzbekistan Republic Stage)
+## 🏆 Competition Achievements
 
+| Year | Competition | Result |
+| :---: | :--- | :--- |
+| **2026** | Kelajak Muhandislari International Festival — Robo Follower | **1st Place** |
+| **2025** | Dubai FIRST Tech Challenge Off-Season | **1st Place — Individual Challenge**; **2nd Place — Team**; **Best Control Award** |
+| **2025** | Almaty TechCup — Central Asia FIRST Championship | **FLL Best Design Award** (Uzbekistan team); **FTC Semifinalist** |
+| **2024** | Robot.Uz International Competition | **1st Place** |
+| **2024** | Red Fest — Tad Industries | **2nd Place** |
+| **2023** | UzRoboChallenge — Bukhara Open Championship | **2nd Place** |
+| **2023** | RoboFest — Bukhara State University | **Certificate of Participation** |
+| **2022** | FIRST Global Challenge — Uzbekistan Republican Stage | **1st Place**; invited to the international stage in Geneva (unable to attend because of the age requirement) |
+
+**Additional recognition:** Dubai FIRST Off-Season 2025 — Finalist Alliance Captain Award (Team The Reckless).
 ---
 
 ## 👥 Our Championship Team Structure (Almaty Tech Cup)
@@ -19,7 +26,7 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 
 | Team Member | Technical Role | Competition / Drive Team Role |
 | :--- | :--- | :--- |
-| **Azimov Mirsaid** | 🎨 Visual & Systems Designer · 🔧 Builder · 💻 Programmer | 🎧 **Strategic Coach** (Match Planning & Coordination) |
+| **Azimov Mirsaid** | Visual design, robot construction & programming contributions | **Coach** (match strategy & coordination) |
 | **Shoxruxmirzo Xafizov** | 📐 CAD Designer | 🎮 **Driver 1** (Manipulator Mechanisms Control) |
 | **Nazarov Asadbek** | 🔧 Mechanical Engineer | 🎮 **Driver 2** (Robot Movement & Positioning) |
 | **Narziyev Akbarshox** | 💻 Software Coder | 🕹 **Human Player** (Field Element Management) |
@@ -28,12 +35,12 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 
 ## 🤖 FTC Almaty Tech Cup 2025 — Team #28865
 
-**Top 10 — FIRST Tech Challenge (FTC)**  
+**FTC Semifinalist — Almaty TechCup 2025**  
 **Almaty, Kazakhstan · 2025**
 
 Our four-member team developed, built, tested, and operated an FTC robot for the Almaty Tech Cup 2025. The project covered concept development, CAD and mechanical design, prototyping, assembly, programming, testing, troubleshooting, driver operation, and match strategy.
 
-### 🎧 My Role — Designer, Builder & Coach
+### My Role — Designer, Builder, Programming Contributor & Coach
 
 I contributed to several parts of the project, including visual design, robot construction, and coding. I supported the team's presentation, worked with teammates during robot development, helped assemble and build the robot, and contributed to programming tasks and competition preparation.
 
@@ -46,7 +53,7 @@ As the team's Coach during matches, I also supported:
 
 | Team Member | Technical Role | Competition Role |
 | :--- | :--- | :--- |
-| **Azimov Mirsaid** | Visual & Systems Designer · Robot Construction · Programming | **Strategic Coach** |
+| **Azimov Mirsaid** | Visual design · Construction · Programming | **Coach** |
 | **Shoxruxmirzo Xafizov** | CAD Designer | Driver — manipulator mechanisms |
 | **Nazarov Asadbek** | Mechanical Engineer | Driver — movement and positioning |
 | **Narziyev Akbarshox** | Software Coder | Human Player |
@@ -76,27 +83,21 @@ The robot went through several development stages:
 6. **Troubleshooting:** Identified issues and refined the robot through repeated testing.
 7. **Competition preparation:** Practiced match scenarios and coordinated the drive team.
 
-<p align="center">
-  <img width="48%" src="https://github.com/user-attachments/assets/c9bf8e58-3523-4c5d-84f2-5504aeae76f3" alt="Robot concept development" />
-  <img width="48%" src="https://github.com/user-attachments/assets/3bebeedc-dd4a-4750-97fc-1d3aec711051" alt="Robot CAD development" />
-</p>
-<p align="center">
-  <img width="48%" src="https://github.com/user-attachments/assets/b3393590-f768-4c87-8bfe-2b3d4d1a555c" alt="Robot prototype" />
-  <img width="48%" src="https://github.com/user-attachments/assets/30de6943-6506-4da6-a6a4-ff2e039f28fa" alt="Robot assembly" />
-</p>
+| **01 · Concept** | **02 · CAD Design** |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/c9bf8e58-3523-4c5d-84f2-5504aeae76f3" width="100%" alt="Initial robot concept" /> | <img src="https://github.com/user-attachments/assets/3bebeedc-dd4a-4750-97fc-1d3aec711051" width="100%" alt="Robot CAD development" /> |
+| **03 · Prototype** | **04 · Assembly** |
+| <img src="https://github.com/user-attachments/assets/b3393590-f768-4c87-8bfe-2b3d4d1a555c" width="100%" alt="Robot prototype" /> | <img src="https://github.com/user-attachments/assets/30de6943-6506-4da6-a6a4-ff2e039f28fa" width="100%" alt="Robot assembly" /> |
 
 ### 🤖 Robot & Competition Photos
 
 The robot was developed specifically for the FTC challenge. Its development brought together mechanical design, robot mechanisms, engineering and assembly, programming, electronics, and driver control.
 
-<p align="center">
-  <img width="48%" src="https://github.com/user-attachments/assets/055e5a29-4eb2-487a-bf95-659d0d4ac7e8" alt="Completed competition robot" />
-  <img width="48%" src="https://github.com/user-attachments/assets/edfaa9d9-0da8-4d94-ad59-abfe73b0fe55" alt="Team robot at work" />
-</p>
-<p align="center">
-  <img width="48%" src="https://github.com/user-attachments/assets/6c5e8cc3-3bb7-47c9-a20e-852d34820167" alt="Robot driving practice" />
-  <img width="48%" src="https://github.com/user-attachments/assets/1307cd4b-9f03-4ecb-b16d-c766722a6707" alt="FTC competition field" />
-</p>
+| **05 · Completed Robot** | **06 · Robot in Operation** |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/055e5a29-4eb2-487a-bf95-659d0d4ac7e8" width="100%" alt="Completed competition robot" /> | <img src="https://github.com/user-attachments/assets/edfaa9d9-0da8-4d94-ad59-abfe73b0fe55" width="100%" alt="Robot operating during testing" /> |
+| **07 · Driver Practice** | **08 · Competition Field** |
+| <img src="https://github.com/user-attachments/assets/6c5e8cc3-3bb7-47c9-a20e-852d34820167" width="100%" alt="Robot driving practice" /> | <img src="https://github.com/user-attachments/assets/1307cd4b-9f03-4ecb-b16d-c766722a6707" width="100%" alt="FTC competition field" /> |
 
 ### 🎮 Competition Roles
 
@@ -114,8 +115,8 @@ The team used a four-person competition structure:
 
 ### 🏆 Competition Result
 
-**Top 10 — FIRST Tech Challenge, Almaty Tech Cup 2025**  
-The competition provided practical experience in competitive robotics, engineering, teamwork, problem-solving, and making decisions under match pressure.
+**FTC Semifinalist; FLL Best Design Award — Almaty TechCup 2025.**  
+The FLL award was earned by the Uzbekistan team; the FTC result refers to the team's semifinal finish. These are separate competition results.
 
 ### 🧠 Skills & Lessons
 
@@ -138,6 +139,11 @@ The project reinforced that competitive robotics depends on the complete develop
 
 ---
 
+
+## 📜 Certificates & Awards
+
+Certificate scans are not yet included in this repository. The achievements above are listed from the available portfolio/CV records; certificate images or PDFs should be added here once supplied.
+
 ## 📸 Media & Highlights
 
 ### Team Presentation & Tournaments
@@ -159,8 +165,8 @@ The project reinforced that competitive robotics depends on the complete develop
 
 ## 🛠 Professional Robotics Experience
 
-### 🎧 FTC Coach, Robot Builder & Designer
-**Almaty Tech Cup 2025**
+### FTC Team Contributor — Design, Construction, Programming & Match Coaching
+**Almaty TechCup 2025**
 * **Robot Construction:** Contributed hands-on to building and assembling the competition robot with the team.
 * **Programming:** Contributed to robot coding and preparation, working alongside the programming and engineering teammates.
 * **Visual Design:** Supported the team's visual presentation and engineering portfolio.
