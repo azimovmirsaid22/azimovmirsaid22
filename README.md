@@ -33,16 +33,15 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 
 Our four-member team developed, built, tested, and operated an FTC robot for the Almaty Tech Cup 2025. The project covered concept development, CAD and mechanical design, prototyping, assembly, programming, testing, troubleshooting, driver operation, and match strategy.
 
-### 🎧 My Role — Designer & Coach
+### 🎧 My Role — Designer, Builder & Coach
 
-I contributed to the team's visual and design-related work, supported the team's presentation, worked with teammates during robot development, and helped prepare for the competition.
+I contributed to several parts of the project, including visual design, robot construction, and coding. I supported the team's presentation, worked with teammates during robot development, helped assemble and build the robot, and contributed to programming tasks and competition preparation.
 
-As the team's Coach during matches, I supported:
+As the team's Coach during matches, I also supported:
 - Match communication and team coordination
-- Strategy and match planning
+- Strategy development and match planning
 - Decision-making during competition
 - Coordination between the drivers and Human Player
-
 ### 👥 Team Structure
 
 | Team Member | Technical Role | Competition Role |
