@@ -154,10 +154,6 @@ The project reinforced that competitive robotics depends on the complete develop
 ---
 
 
-## 📜 Certificates & Awards
-
-Certificate scans are not yet included in this repository. The achievements above are listed from the available portfolio/CV records; certificate images or PDFs should be added here once supplied.
-
 ## 📸 Media & Highlights
 
 ### Team Presentation & Tournaments
