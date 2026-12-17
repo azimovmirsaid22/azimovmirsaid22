@@ -26,6 +26,49 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 
 ---
 
+## 🤖 FTC Almaty Tech Cup 2025 — Team #28865
+
+**Top 10 — FIRST Tech Challenge (FTC)**  
+**Location:** Almaty, Kazakhstan · **Year:** 2025
+
+Our four-member team developed, built, tested, and operated an FTC robot for the Almaty Tech Cup 2025. The project involved CAD and mechanical design, engineering and assembly, programming, testing, troubleshooting, driver operation, and match strategy.
+
+### 🎧 My Role — Designer & Coach
+
+I contributed to the team's visual and design-related work, supported the team's presentation, worked with teammates during robot development, and helped prepare for the competition.
+
+As the team's Coach during matches, I supported:
+- Match communication and team coordination
+- Strategy and match planning
+- Decision-making during competition
+- Coordination between the drivers and Human Player
+
+### 👥 Team Structure
+
+| Team Member | Technical Role | Competition Role |
+| :--- | :--- | :--- |
+| **Azimov Mirsaid** | Visual & Systems Designer | **Strategic Coach** |
+| **Shoxruxmirzo Xafizov** | CAD Designer | Driver — manipulator mechanisms |
+| **Nazarov Asadbek** | Mechanical Engineer | Driver — movement and positioning |
+| **Narziyev Akbarshox** | Software Coder | Human Player |
+
+### 🤖 Robot Development
+
+The team documented the development process from concept and CAD design through prototyping, assembly, testing, troubleshooting, and competition preparation. The project brought together mechanical design, robot mechanisms, engineering, programming, electronics, and driver control.
+
+### 📚 Project Skills & Lessons
+
+The project provided practical team experience in:
+- Competitive robotics and FIRST Tech Challenge
+- CAD design and mechanical engineering
+- Robot programming, electronics, and mechanism development
+- Testing, troubleshooting, and iterative improvement
+- Competition strategy, communication, and quick decision-making under pressure
+
+**Project documentation:** [FTC Almaty Tech Cup 2025 — Full Repository](https://github.com/khafizoffshokhrukh-debug/FTC-Almaty-Tech-Cup-2025)
+
+---
+
 ## 📸 Media & Highlights
 
 ### Team Presentation & Tournaments
