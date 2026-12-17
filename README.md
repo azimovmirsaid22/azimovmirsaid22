@@ -1,7 +1,7 @@
 # 🤖 Hi, I'm Mirsaid Azimov! 
-### Robotics Systems Designer & FTC Strategic Coach
+### Robotics Systems Designer, Builder & Programmer | FTC Coach
 
-Welcome to my GitHub profile! I am a robotics systems designer and competition coach specializing in team strategy, visual presentation, and hardware-software system design. Currently driving innovation within the **FIRST Tech Challenge (FTC)** ecosystem.
+Welcome to my GitHub profile! I am a robotics systems designer and competition coach specializing in team strategy, visual presentation, and hardware-software system design. My work also includes hands-on robot construction, assembly, and programming within the **FIRST Tech Challenge (FTC)** ecosystem.
 
 ---
 
@@ -19,7 +19,7 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 
 | Team Member | Technical Role | Competition / Drive Team Role |
 | :--- | :--- | :--- |
-| **Azimov Mirsaid** | 🎨 Visual & Systems Designer | 🎧 **Strategic Coach** (Match Planning & Coordination) |
+| **Azimov Mirsaid** | 🎨 Visual & Systems Designer · 🔧 Builder · 💻 Programmer | 🎧 **Strategic Coach** (Match Planning & Coordination) |
 | **Shoxruxmirzo Xafizov** | 📐 CAD Designer | 🎮 **Driver 1** (Manipulator Mechanisms Control) |
 | **Nazarov Asadbek** | 🔧 Mechanical Engineer | 🎮 **Driver 2** (Robot Movement & Positioning) |
 | **Narziyev Akbarshox** | 💻 Software Coder | 🕹 **Human Player** (Field Element Management) |
@@ -46,7 +46,7 @@ As the team's Coach during matches, I also supported:
 
 | Team Member | Technical Role | Competition Role |
 | :--- | :--- | :--- |
-| **Azimov Mirsaid** | Visual & Systems Designer | **Strategic Coach** |
+| **Azimov Mirsaid** | Visual & Systems Designer · Robot Construction · Programming | **Strategic Coach** |
 | **Shoxruxmirzo Xafizov** | CAD Designer | Driver — manipulator mechanisms |
 | **Nazarov Asadbek** | Mechanical Engineer | Driver — movement and positioning |
 | **Narziyev Akbarshox** | Software Coder | Human Player |
@@ -159,11 +159,12 @@ The project reinforced that competitive robotics depends on the complete develop
 
 ## 🛠 Professional Robotics Experience
 
-### 🎧 Strategic Coach & UI/UX Designer
-**Almaty Tech Cup 2025 & Dubai FIRST Off-Season** (2025 - Present)
-* **Match Strategy & Planning:** Directed real-time game strategy, alliance communications, and quick-response decisions under strict tournament pressure.
-* **Visual Identity & Design:** Spearheaded the team's visual presentations, technical portfolio design, and identity branding.
-* **Team Coordination:** Managed cross-functional synchronization between CAD development, coding milestones, and mechanical testing phases.
+### 🎧 FTC Coach, Robot Builder & Designer
+**Almaty Tech Cup 2025**
+* **Robot Construction:** Contributed hands-on to building and assembling the competition robot with the team.
+* **Programming:** Contributed to robot coding and preparation, working alongside the programming and engineering teammates.
+* **Visual Design:** Supported the team's visual presentation and engineering portfolio.
+* **Match Strategy & Coordination:** Helped with match planning, communication, decision-making, and coordination during competition.
 
 ### 🦾 Robotics Student / Engineer
 **Robotics Intern** — *Robots & Me* (2019 - Present)
@@ -184,9 +185,11 @@ The project reinforced that competitive robotics depends on the complete develop
 
 
 ### ⚙️ Domain Competencies
-* **Management & Strategy:** Competition Coaching, Decision Making, Systems Engineering Frameworks, Risk Assessment 🧠
-* **Hardware Systems:** Prototyping, Actuator & Driver Integration, Sensor Networks (Arduino, STM32 platforms) ⚡️
-* **Workflow Tools:** Git, GitHub, Arduino IDE, Visual Studio Code, CAD Review 🛠
+* **Robotics Development:** Robot construction, assembly, prototyping, testing, and troubleshooting ⚙️
+* **Programming & Electronics:** Robot programming, Arduino, STM32 platforms, sensor and actuator integration 💻
+* **Design & Engineering:** Visual design, CAD review, hardware-software integration 🛠
+* **Competition Skills:** Match strategy, team communication, coordination, and decision-making 🧠
+* **Workflow Tools:** Git, GitHub, Arduino IDE, Visual Studio Code
 
 
 
