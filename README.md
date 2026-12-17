@@ -20,7 +20,7 @@ Welcome to my GitHub profile! I am a robotics systems designer and competition c
   <p><strong>AL-CRINGE Engineering Portfolio · 2025</strong><br/>FTC team project, robot development, and engineering documentation.</p>
   <hr/>
   <p>
-    <a href="https://github.com/user-attachments/files/33451795/engineering.portfolio.pdf">
+    <a href="https://github.com/azimovmirsaid22/azimovmirsaid22/blob/main/engineering.portfolio.pdf">
       <img src="https://img.shields.io/badge/OPEN-THE%20RECKLESS%20PORTFOLIO-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Open The Reckless Engineering Portfolio PDF" />
     </a>
   </p>
