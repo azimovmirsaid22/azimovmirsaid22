@@ -36,13 +36,13 @@ During the international **Almaty Tech Cup 2025**, our 4-member squad executed a
 
 </p>
 
-### 📺 Team's portfolio
-<p align="center">
- https://github.com/user-attachments/files/33451795/engineering.portfolio.pdf
+### 📁 Engineering Portfolios
 
+**01. AL-CRINGE Engineering Portfolio (2025)**  
+[View PDF](./engineering%20portfolio%20AlCringe_.pdf)
 
-  </a>
-</p>
+**02. Engineering Portfolio**  
+[View existing portfolio](https://github.com/user-attachments/files/33451795/engineering.portfolio.pdf)
 
 
 ## 🛠 Professional Robotics Experience
